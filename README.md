@@ -3,6 +3,8 @@
 ### A Spatial Approach to Distributed Ledger Architecture with Block-Level Programmability
 
 ---
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/8fcdb75b-6bb2-4404-8f4e-b631682abfb4" />
+
 
 ## Overview
 
